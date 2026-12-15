@@ -132,6 +132,7 @@ def create_arrow(addr, time_arrow):
 
 
 def main():
+    open("Users.txt", "a").close()  # create the accounts file on first run
     sock = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
     sock.bind((IP, PORT))
     threads = []

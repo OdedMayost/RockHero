@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+Users.txt
+Music/*
+!Music/README.md
